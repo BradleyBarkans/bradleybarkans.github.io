@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDIT: your name in the browser tab -->
+<title>Your Name – Portfolio</title>
+<meta name="description" content="Portfolio of Your Name">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #FAFAF8; color: #17191C; font-family: Inter, system-ui, sans-serif; }
+  h1, h2, h3, p { margin: 0; }
+  a { color: #1F4FD1; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 72px 0 48px; }
+  header .wrap { display: flex; flex-direction: column; gap: 16px; }
+  h1 { font-size: 44px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+  .title { font-size: 19px; color: #4A4F57; }
+  .intro { font-size: 17px; line-height: 1.6; color: #4A4F57; max-width: 640px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 8px; }
+  .btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid #C9CBCF; color: #17191C; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px; }
+  .btn.primary { background: #17191C; border-color: #17191C; color: #fff; }
+  .btn:hover { border-color: #17191C; }
+  section, footer { border-top: 1px solid #E3E4E6; }
+  section .wrap { padding-top: 48px; padding-bottom: 72px; display: flex; flex-direction: column; gap: 24px; }
+  h2 { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+  .card { padding: 24px; background: #fff; border: 1px solid #E3E4E6; border-radius: 12px; text-decoration: none; color: #17191C; display: flex; flex-direction: column; gap: 10px; transition: border-color .15s, box-shadow .15s; }
+  .card:hover { border-color: #1F4FD1; box-shadow: 0 4px 16px rgba(23,25,28,.06); }
+  .card h3 { font-size: 19px; font-weight: 600; }
+  .card p { font-size: 15px; line-height: 1.55; color: #4A4F57; }
+  .card span { font-size: 15px; font-weight: 600; color: #1F4FD1; padding-top: 6px; }
+  footer p { padding: 28px 0; font-size: 14px; color: #5F646C; }
+  @media (max-width: 600px) { header { padding: 48px 0 36px; } h1 { font-size: 34px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <!-- EDIT: name, title and intro -->
+    <h1>Your Name</h1>
+    <p class="title">Your title or field</p>
+    <p class="intro">A short introduction: who you are, what you do, and what you're looking for.</p>
+    <div class="buttons">
+      <!-- EDIT: replace each # with a link; keep mailto: in front of your email -->
+      <a class="btn primary" href="#" target="_blank" rel="noopener">Resume</a>
+      <a class="btn" href="mailto:you@example.com">Email</a>
+      <a class="btn" href="#" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Work</h2>
+    <div class="grid">
+      <!-- EDIT: one block per box. Replace # with the document's link, then the title and description.
+           To add a box, copy a whole <a class="card"> ... </a> block. To remove one, delete its block. -->
+      <a class="card" href="HuskySat-2-Structural-Analysis-Report.pdf" target="_blank" rel="noopener">
+        <h3>HuskySat-2 Structural Analysis Report</h3>
+        <p>Quasi-static, modal, random-vibration and fatigue FEA of a 3U CubeSat in Ansys Mechanical, written for the UNP Critical Design Review.</p>
+        <span>Open document →</span>
+      </a>
+      <a class="card" href="#" target="_blank" rel="noopener">
+        <h3>Project title</h3>
+        <p>One or two sentences about this work.</p>
+        <span>Open document →</span>
+      </a>
+      <a class="card" href="#" target="_blank" rel="noopener">
+        <h3>Project title</h3>
+        <p>One or two sentences about this work.</p>
+        <span>Open document →</span>
+      </a>
+      <a class="card" href="#" target="_blank" rel="noopener">
+        <h3>Project title</h3>
+        <p>One or two sentences about this work.</p>
+        <span>Open document →</span>
+      </a>
+      <a class="card" href="#" target="_blank" rel="noopener">
+        <h3>Project title</h3>
+        <p>One or two sentences about this work.</p>
+        <span>Open document →</span>
+      </a>
+      <a class="card" href="#" target="_blank" rel="noopener">
+        <h3>Project title</h3>
+        <p>One or two sentences about this work.</p>
+        <span>Open document →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <!-- EDIT: your name -->
+    <p>© 2026 Your Name</p>
+  </div>
+</footer>
+
+</body>
+</html>
