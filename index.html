@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDIT: your name in the browser tab -->
+<title>Bradley Barkans – Portfolio</title>
+<meta name="description" content="Portfolio of Bradley Barkans">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #FAFAF8; color: #17191C; font-family: Inter, system-ui, sans-serif; }
+  h1, h2, h3, p { margin: 0; }
+  a { color: #1F4FD1; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 72px 0 48px; }
+  header .wrap { display: flex; flex-direction: column; gap: 16px; }
+  h1 { font-size: 44px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1; }
+  .title { font-size: 19px; color: #4A4F57; }
+  .intro { font-size: 17px; line-height: 1.6; color: #4A4F57; max-width: 640px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 8px; }
+  .btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid #C9CBCF; color: #17191C; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 15px; }
+  .btn.primary { background: #17191C; border-color: #17191C; color: #fff; }
+  .btn:hover { border-color: #17191C; }
+  section, footer { border-top: 1px solid #E3E4E6; }
+  section .wrap { padding-top: 48px; padding-bottom: 72px; display: flex; flex-direction: column; gap: 24px; }
+  h2 { font-size: 26px; font-weight: 600; letter-spacing: -0.01em; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+  .card { padding: 24px; background: #fff; border: 1px solid #E3E4E6; border-radius: 12px; text-decoration: none; color: #17191C; display: flex; flex-direction: column; gap: 10px; transition: border-color .15s, box-shadow .15s; }
+  .card:hover { border-color: #1F4FD1; box-shadow: 0 4px 16px rgba(23,25,28,.06); }
+  .card h3 { font-size: 19px; font-weight: 600; }
+  .card p { font-size: 15px; line-height: 1.55; color: #4A4F57; }
+  .card span { font-size: 15px; font-weight: 600; color: #1F4FD1; padding-top: 6px; }
+  footer p { padding: 28px 0; font-size: 14px; color: #5F646C; }
+  @media (max-width: 600px) { header { padding: 48px 0 36px; } h1 { font-size: 34px; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <!-- EDIT: name, title and intro -->
+    <h1>Bradley Barkans</h1>
+    <p class="title">Student at the University of Washington | Husky Satellite Lab structural and thermal engineer</p>
+    <p class="intro">Hello! I'm a sophomore at the UW double majoring in aerospace engineering and chemistry. As a structures and thermal engineer at the Husky Satellite Lab, I run FEA and thermal analysis and help assemble flight hardware. I'm especially interested in propulsion and rocket engine design, and I'm currently looking for internships in that area.</p>
+    <div class="buttons">
+      <!-- EDIT: replace each # with a link; keep mailto: in front of your email -->
+      <a class="btn primary" href="Bradley-Barkans-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a class="btn" id="email-btn" href="mailto:barkansbradley@gmail.com" title="Click to copy barkansbradley@gmail.com">Email</a>
+      <a class="btn" href="https://www.linkedin.com/in/bradley-barkans" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Work</h2>
+    <div class="grid">
+      <!-- EDIT: one block per box. Replace # with the document's link, then the title and description.
+           To add a box, copy a whole <a class="card"> ... </a> block. To remove one, delete its block. -->
+      <a class="card" href="HuskySat-2-Structural-Analysis-Report.pdf" target="_blank" rel="noopener">
+        <h3>HuskySat-2 Structural Analysis Report</h3>
+        <p>A report for Husky Satellite Lab's critical design review written by Bradley Barkans and Galileo Hannigan on the FEA of the HS2 satellite conducted to demonstrate the satellite's ability to survive launch conditions</p>
+        <span>Open document →</span>
+      </a>
+      <a class="card" href="HuskySat-2-Preliminary-Assembly-Procedure.pdf" target="_blank" rel="noopener">
+        <h3>HuskySat-2 Preliminary assembly procedure report</h3>
+        <p>A preliminary assembly procedure for the HS2 satellite, written by Bradley Barkans and Reeva Nedungadi using CAD models from the Husky Satellite Lab structures team. It covers the assembly of the payload structure and full structure, with component and fastener lists, torque specs, and an exploded view for each step.</p>
+        <span>Open document →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <!-- EDIT: your name -->
+    <p>© 2026 Bradley Barkans</p>
+  </div>
+</footer>
+
+<script>
+  // Email button: copies the address and shows it, instead of opening an email app
+  (function () {
+    var btn = document.getElementById('email-btn');
+    var email = 'barkansbradley@gmail.com';
+    var label = btn.textContent;
+    var timer;
+    function done(msg) {
+      btn.textContent = msg;
+      clearTimeout(timer);
+      timer = setTimeout(function () { btn.textContent = label; }, 2500);
+    }
+    function fallbackCopy() {
+      var t = document.createElement('textarea');
+      t.value = email; t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(t);
+      done(ok ? 'Copied: ' + email : email);
+    }
+    btn.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(email).then(function () { done('Copied: ' + email); }, fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
+    });
+  })();
+</script>
+
+</body>
+</html>
